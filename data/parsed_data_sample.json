@@ -1,0 +1,232 @@
+{
+  "data": {
+    "web3Project": {
+      "name": "Linea",
+      "symbol": "LINEA",
+      "description": "Linea is a type 2 zero knowledge Ethereum Virtual Machine that replicates an Ethereum environment by leveraging rollups.",
+      "website": "https://linea.build/?utm_source=dropstab",
+      "category": "Others",
+      "chain": "Ethereum",
+      "launchStatus": "Mainnet",
+      "isPublished": true,
+      "isDeleted": false,
+      "createdById": "system",
+      "updatedById": "system"
+    },
+    "socials": {
+      "twitter": "https://twitter.com/LineaBuild",
+      "discord": "https://discord.com/invite/linea",
+      "telegram": null,
+      "medium": null,
+      "github": null
+    },
+    "fundraising": {
+      "totalRaised": null,
+      "notableInvestors": [],
+      "fundingRounds": []
+    },
+    "tokenomic": {
+      "tokenName": "Linea",
+      "tokenSymbol": "LINEA",
+      "tokenType": "Utility",
+      "totalSupply": 72009990000,
+      "circulatingSupply": 15482147850,
+      "allocations": []
+    },
+    "exchanges": [
+      {
+        "exchangeName": "Binance Futures",
+        "exchangeSlug": "binance-futures",
+        "tradingPairName": "LINEAUSDT",
+        "tradingPairUrl": "https://www.binance.com/en/futures/LINEAUSDT",
+        "price": 0.0285,
+        "vol24h": 242675253.6768597,
+        "logoUrl": "https://static.images.dropstab.com/images/exchanges/binance_futures.svg"
+      },
+      {
+        "exchangeName": "OKX Futures",
+        "exchangeSlug": "okex-swap",
+        "tradingPairName": "LINEA-USDT-SWAP",
+        "tradingPairUrl": "https://www.okx.com/trade-swap/LINEA-USDT-SWAP",
+        "price": 0.0284,
+        "vol24h": 145596358.45077556,
+        "logoUrl": "https://static.images.dropstab.com/images/exchanges/okex_swap.svg"
+      },
+      {
+        "exchangeName": "Binance",
+        "exchangeSlug": "binance",
+        "tradingPairName": "LINEA",
+        "tradingPairUrl": "https://www.binance.com/en/trade/LINEA_USDT?ref=551854149",
+        "price": 0.0284,
+        "vol24h": 69853716.28634,
+        "logoUrl": "https://static.images.dropstab.com/images/exchanges/binance.svg"
+      },
+      {
+        "exchangeName": "Bybit (Futures)",
+        "exchangeSlug": "bybit",
+        "tradingPairName": "LINEAUSDT",
+        "tradingPairUrl": "https://www.bybit.com/trade/usdt/LINEAUSDT?affiliate_id=59989  ",
+        "price": 0.0285,
+        "vol24h": 54986749.844639786,
+        "logoUrl": "https://static.images.dropstab.com/images/exchanges/bybit.svg"
+      },
+      {
+        "exchangeName": "OKX",
+        "exchangeSlug": "okex",
+        "tradingPairName": "LINEA",
+        "tradingPairUrl": "https://www.okx.com/trade-spot/LINEA-USDT",
+        "price": 0.0284,
+        "vol24h": 25413375.968835,
+        "logoUrl": "https://static.images.dropstab.com/images/exchanges/okex.svg"
+      }
+    ],
+    "activities": [
+      {
+        "title": "Linea",
+        "url": "https://linea-ignition.brevis.network/",
+        "description": "Linea Ignition is an incentive program designed to reward liquidity providers on Linea Mainnet. Participants can earn LINEA rewards by engaging in specific activities on leading protocols.",
+        "startDate": "2025-09-02T00:00:00.000Z",
+        "endDate": "2025-10-26T00:00:00.000Z",
+        "ecosystem": "Layer-2",
+        "totalFundsRaised": null,
+        "metadata": {
+          "score": "NOT_RATED",
+          "status": "ACTIVE",
+          "activityType": "Pool",
+          "tags": []
+        }
+      },
+      {
+        "title": "Linea",
+        "url": "https://linea.build/hub/airdrop",
+        "description": "Line airdrop eligibility checker is now live ahead of the September 10 TGE. Connect your wallet and check your allocation.",
+        "startDate": "2025-09-10T10:00:00.000Z",
+        "endDate": "2025-12-09T00:00:00.000Z",
+        "ecosystem": "Layer-2",
+        "totalFundsRaised": null,
+        "metadata": {
+          "score": "NOT_RATED",
+          "status": "CLAIM",
+          "activityType": "AirDrop",
+          "tags": [
+            {
+              "id": 4,
+              "slug": "airdrop",
+              "name": "AirDrop"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Linea",
+        "url": "https://linea.build/hub",
+        "description": "Linea has launched its own ecosystem hub where you can interact with various dapps, complete quests, earn daily rewards, and much more.",
+        "startDate": "2025-08-05T00:00:00.000Z",
+        "endDate": null,
+        "ecosystem": "Layer-2",
+        "totalFundsRaised": null,
+        "metadata": {
+          "score": "NOT_RATED",
+          "status": "ENDED",
+          "activityType": "Quest",
+          "tags": [
+            {
+              "id": 18,
+              "slug": "quest",
+              "name": "Quest"
+            }
+          ]
+        }
+      }
+    ],
+    "investors": [],
+    "performance": [
+      {
+        "baseAsset": "USD",
+        "h1": 1.1353954367903762,
+        "h24": 8.14125204212457,
+        "d7": 19.995434013973945,
+        "mo1": null,
+        "mo3": null,
+        "y1": null
+      },
+      {
+        "baseAsset": "BTC",
+        "h1": 1.1658398395770986,
+        "h24": 8.546163816646946,
+        "d7": 18.543974893186977,
+        "mo1": null,
+        "mo3": null,
+        "y1": null
+      },
+      {
+        "baseAsset": "ETH",
+        "h1": 1.346718260941171,
+        "h24": 9.252350377706842,
+        "d7": 20.314523581443723,
+        "mo1": null,
+        "mo3": null,
+        "y1": null
+      }
+    ],
+    "priceData": {
+      "price": 0.02841,
+      "change_1h": 1.1353954367903762,
+      "change_24h": 8.14125204212457,
+      "volume_24h": 210692962.7400386,
+      "market_cap": 439538177.4615,
+      "recorded_at": "2025-09-19T07:09:29.771Z"
+    },
+    "communityMetrics": {
+      "twitterFollowers": 77625,
+      "discordMembers": null,
+      "telegramMembers": null,
+      "githubStars": null
+    },
+    "tgeInfo": {
+      "tgeDate": "2025-09-02T20:50:00.000Z",
+      "tgeExchange": null,
+      "initialMarketcap": 439538177.4615
+    },
+    "preMarketPricing": [],
+    "faqs": [
+      {
+        "question": "What is Linea (LINEA) in crypto?",
+        "answer": "Linea is a crypto token used to incentivize adoption on Linea’s zkEVM Layer-2 by ConsenSys. It powers ecosystem rewards and growth while ETH remains the gas token; tokenomics cover allocation, emissions, and holder utility. Curious fact: Linea is often compared with other Ethereum L2s like Arbitrum and Optimism."
+      },
+      {
+        "question": "How to buy LINEA with USDT?",
+        "answer": "Now actively trading, so you can purchase it on popular exchanges like Binance or OKX. Simply swap your USDT for LINEA on a supported platform, and consider adding it to your watchlist to track price movements. Straightforward, but important for staying on top of the market."
+      },
+      {
+        "question": "How many LINEA tokens are in circulation?",
+        "answer": "Circulating supply at TGE: 15.842B LINEA (≈22%). Total supply: 72.00999B. Max supply: 72.00999B. These supply levels often drive USD/USDT price action as unlocks roll out."
+      },
+      {
+        "question": "What are the upcoming token unlocks (vesting)?",
+        "answer": "- Ecosystem Fund (75%): 10-year schedule (~10%/yr early, tapering to ~2% by year 10)  \n- ConsenSys Treasury (15%): Locked for 5 years  \n- Airdrop: 9.36B LINEA fully unlocked at TGE, claimable Sep 10 – Dec 9, 2025"
+      },
+      {
+        "question": "Who invested in Linea during fundraising?",
+        "answer": "- No token investors (no VC/team allocations)  \n- [ConsenSys](https://dropstab.com/coins/consensys/fundraising) raised $725M USD from:  \n  - Microsoft  \n  - SoftBank  \n  - Dragonfly  \n  - Coinbase Ventures"
+      },
+      {
+        "question": "How big is the airdrop and who’s eligible?",
+        "answer": "9.36B LINEA (≈13% of supply) for 749,662 wallets. You qualify with LXP ≥ 2,000 (Voyage) or LXP-L ≥ 15,000 (Surge). There are 7 tiers; plus three +10% boosts (max +30%) for early use (pre-Mar 27, 2024), activity in 6 months (Aug 1, 2024–Jun 30, 2025), and MetaMask usage by Jun 30, 2025."
+      },
+      {
+        "question": "When can I claim, and are tokens locked?",
+        "answer": "Sep 10 → Dec 9, 2025 (90 days). Unclaimed tokens return to the Ecosystem Fund. Airdropped LINEA is fully unlocked at TGE; after listings, you can trade it on USD/USDT pairs."
+      },
+      {
+        "question": "What is Linea Ignition and what’s the early impact?",
+        "answer": "A 10-week incentives program (from Aug 18, 2025) distributing 1.0B LINEA to LPs/lenders on Etherex, Aave, and Euler, ZK-verified by Brevis. Early results: TVL +~60% to ~$1.0B (peaked ~$1.2B), with >$190M DEX activity into TGE."
+      }
+    ]
+  },
+  "metadata": {
+    "source": "dropstab.com",
+    "crawledAt": "2025-09-19T07:09:29.771Z",
+    "originalUrl": "https://dropstab.com/coins/linea"
+  }
+}
