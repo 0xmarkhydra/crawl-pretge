@@ -1,8 +1,5 @@
 const fs = require('fs-extra');
-const path = require('path');
 const DropstabParser = require('./parsers/dropstabParser');
-const PlasmaParser = require('./parsers/plasmaParser');
-const DatabaseService = require('./services/databaseService');
 
 async function testParser() {
     try {
@@ -143,109 +140,6 @@ async function testParser() {
     } catch (error) {
         console.error('❌ Test failed:', error.message);
         console.error('Stack:', error.stack);
-    }
-}
-
-/**
- * Function để lưu thông tin Plasma (XPL) vào database
- */
-async function savePlasmaData() {
-    // Kiểm tra DATABASE_URL trước khi khởi tạo database service
-    if (!process.env.DATABASE_URL) {
-        console.log('⚠️  DATABASE_URL not configured. Running in test mode without database save.');
-        console.log('   To save to database, please configure DATABASE_URL in environment variables.\n');
-        
-        // Chỉ parse và hiển thị data mà không lưu vào database
-        const plasmaParser = new PlasmaParser();
-        const parsedData = plasmaParser.parseForPrisma();
-        
-        console.log('📊 PLASMA PROJECT INFO (TEST MODE):');
-        console.log(`   Name: ${parsedData.data.web3Project.name}`);
-        console.log(`   Symbol: ${parsedData.data.web3Project.symbol}`);
-        console.log(`   Category: ${parsedData.data.web3Project.category}`);
-        console.log(`   Chain: ${parsedData.data.web3Project.chain}`);
-        console.log(`   Launch Status: ${parsedData.data.web3Project.launchStatus}`);
-        console.log(`   Website: ${parsedData.data.web3Project.website || 'N/A'}\n`);
-
-        // Save parsed data to JSON for inspection
-        const outputFile = 'data/plasma_parsed_data.json';
-        await fs.writeFile(outputFile, JSON.stringify(parsedData, null, 2));
-        console.log(`💾 Plasma parsed data saved to: ${outputFile}`);
-
-        console.log('\n🎯 SUMMARY (TEST MODE):');
-        console.log(`   💰 Tokenomic: Total Supply ${parsedData.data.tokenomic.totalSupply.toLocaleString()}, Circulating ${parsedData.data.tokenomic.circulatingSupply.toLocaleString()}`);
-        console.log(`   💸 Fundraising: Total Raised $${parsedData.data.fundraising.totalRaised.toLocaleString()}`);
-        console.log(`   📈 Price: $${parsedData.data.priceData.price} (${parsedData.data.priceData.change_24h}% 24h)`);
-        console.log(`   🏪 Exchanges: ${parsedData.data.exchanges.length} exchanges`);
-        console.log(`   🏗️  Investors: ${parsedData.data.investors.length} investors`);
-        console.log(`   ❓ FAQs: ${parsedData.data.faqs.length} questions`);
-        console.log(`   🎯 Activities: ${parsedData.data.activities.length} activities`);
-        
-        return;
-    }
-    
-    const dbService = new DatabaseService();
-    
-    try {
-        console.log('🚀 STARTING PLASMA (XPL) DATA SAVE...');
-        console.log('=' .repeat(50));
-
-        // Tạo PlasmaParser và parse data
-        const plasmaParser = new PlasmaParser();
-        const parsedData = plasmaParser.parseForPrisma();
-
-        console.log('📊 PLASMA PROJECT INFO:');
-        console.log(`   Name: ${parsedData.data.web3Project.name}`);
-        console.log(`   Symbol: ${parsedData.data.web3Project.symbol}`);
-        console.log(`   Category: ${parsedData.data.web3Project.category}`);
-        console.log(`   Chain: ${parsedData.data.web3Project.chain}`);
-        console.log(`   Launch Status: ${parsedData.data.web3Project.launchStatus}`);
-        console.log(`   Website: ${parsedData.data.web3Project.website || 'N/A'}\n`);
-
-        // Kiểm tra xem project đã tồn tại chưa
-        const existingProject = await dbService.findProjectBySymbol('XPL');
-        
-        if (existingProject) {
-            console.log('⚠️  Project XPL already exists in database');
-            console.log(`   Existing Project ID: ${existingProject.id}`);
-            console.log(`   Created At: ${existingProject.createdAt}`);
-            console.log(`   Last Updated: ${existingProject.updatedAt}\n`);
-            
-            // Update existing project with new data
-            console.log('🔄 Updating existing project...');
-            const updatedProject = await dbService.updateProjectData(existingProject.id, parsedData);
-            console.log(`✅ Project updated successfully! ID: ${updatedProject.id}\n`);
-        } else {
-            // Lưu data vào database
-            console.log('💾 Saving Plasma data to database...');
-            const result = await dbService.saveProjectData(parsedData);
-            
-            console.log('✅ PLASMA DATA SAVED SUCCESSFULLY!');
-            console.log(`   Project ID: ${result.project.id}`);
-            console.log(`   Project Name: ${result.project.name}`);
-            console.log(`   Symbol: ${result.project.symbol}`);
-            console.log(`   Created At: ${result.project.createdAt}`);
-        }
-
-        // Save parsed data to JSON for inspection
-        const outputFile = 'data/plasma_parsed_data.json';
-        await fs.writeFile(outputFile, JSON.stringify(parsedData, null, 2));
-        console.log(`💾 Plasma parsed data saved to: ${outputFile}`);
-
-        console.log('\n🎯 SUMMARY:');
-        console.log(`   💰 Tokenomic: Total Supply ${parsedData.data.tokenomic.totalSupply.toLocaleString()}, Circulating ${parsedData.data.tokenomic.circulatingSupply.toLocaleString()}`);
-        console.log(`   💸 Fundraising: Total Raised $${parsedData.data.fundraising.totalRaised.toLocaleString()}`);
-        console.log(`   📈 Price: $${parsedData.data.priceData.price} (${parsedData.data.priceData.change_24h}% 24h)`);
-        console.log(`   🏪 Exchanges: ${parsedData.data.exchanges.length} exchanges`);
-        console.log(`   🏗️  Investors: ${parsedData.data.investors.length} investors`);
-        console.log(`   ❓ FAQs: ${parsedData.data.faqs.length} questions`);
-        console.log(`   🎯 Activities: ${parsedData.data.activities.length} activities`);
-
-    } catch (error) {
-        console.error('❌ Save Plasma data failed:', error.message);
-        console.error('Stack:', error.stack);
-    } finally {
-        await dbService.disconnect();
     }
 }
 

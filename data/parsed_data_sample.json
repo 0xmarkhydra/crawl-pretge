@@ -48,7 +48,7 @@
         "exchangeSlug": "okex-swap",
         "tradingPairName": "LINEA-USDT-SWAP",
         "tradingPairUrl": "https://www.okx.com/trade-swap/LINEA-USDT-SWAP",
-        "price": 0.0284,
+        "price": 0.0285,
         "vol24h": 145596358.45077556,
         "logoUrl": "https://static.images.dropstab.com/images/exchanges/okex_swap.svg"
       },
@@ -57,8 +57,8 @@
         "exchangeSlug": "binance",
         "tradingPairName": "LINEA",
         "tradingPairUrl": "https://www.binance.com/en/trade/LINEA_USDT?ref=551854149",
-        "price": 0.0284,
-        "vol24h": 69853716.28634,
+        "price": 0.0285,
+        "vol24h": 70085489.65376,
         "logoUrl": "https://static.images.dropstab.com/images/exchanges/binance.svg"
       },
       {
@@ -76,7 +76,7 @@
         "tradingPairName": "LINEA",
         "tradingPairUrl": "https://www.okx.com/trade-spot/LINEA-USDT",
         "price": 0.0284,
-        "vol24h": 25413375.968835,
+        "vol24h": 25522716.75637,
         "logoUrl": "https://static.images.dropstab.com/images/exchanges/okex.svg"
       }
     ],
@@ -143,39 +143,39 @@
     "performance": [
       {
         "baseAsset": "USD",
-        "h1": 1.1353954367903762,
-        "h24": 8.14125204212457,
-        "d7": 19.995434013973945,
+        "h1": 1.7648932798995487,
+        "h24": 7.990684226942801,
+        "d7": 20.75068049981872,
         "mo1": null,
         "mo3": null,
         "y1": null
       },
       {
         "baseAsset": "BTC",
-        "h1": 1.1658398395770986,
-        "h24": 8.546163816646946,
-        "d7": 18.543974893186977,
+        "h1": 1.822932228661056,
+        "h24": 8.369805057029133,
+        "d7": 19.319790554219686,
         "mo1": null,
         "mo3": null,
         "y1": null
       },
       {
         "baseAsset": "ETH",
-        "h1": 1.346718260941171,
-        "h24": 9.252350377706842,
-        "d7": 20.314523581443723,
+        "h1": 1.9666029570648336,
+        "h24": 9.193849930996256,
+        "d7": 21.40626858677559,
         "mo1": null,
         "mo3": null,
         "y1": null
       }
     ],
     "priceData": {
-      "price": 0.02841,
-      "change_1h": 1.1353954367903762,
-      "change_24h": 8.14125204212457,
-      "volume_24h": 210692962.7400386,
-      "market_cap": 439538177.4615,
-      "recorded_at": "2025-09-19T07:09:29.771Z"
+      "price": 0.02837,
+      "change_1h": 1.7648932798995487,
+      "change_24h": 7.990684226942801,
+      "volume_24h": 211789166.94774675,
+      "market_cap": 439383355.983,
+      "recorded_at": "2025-09-19T07:15:28.757Z"
     },
     "communityMetrics": {
       "twitterFollowers": 77625,
@@ -186,7 +186,7 @@
     "tgeInfo": {
       "tgeDate": "2025-09-02T20:50:00.000Z",
       "tgeExchange": null,
-      "initialMarketcap": 439538177.4615
+      "initialMarketcap": 439383355.983
     },
     "preMarketPricing": [],
     "faqs": [
@@ -226,7 +226,7 @@
   },
   "metadata": {
     "source": "dropstab.com",
-    "crawledAt": "2025-09-19T07:09:29.771Z",
+    "crawledAt": "2025-09-19T07:15:28.757Z",
     "originalUrl": "https://dropstab.com/coins/linea"
   }
 }
